@@ -1,0 +1,232 @@
+/* ==========================================================================
+   RASWEB responsive rules
+   Viewport breakpoints (approved):
+     Mobile  : up to 767px   (base styles, drawer sidebar)
+     Tablet  : 768px - 1023px
+     Desktop : 1024px and above
+   Page content grids use container queries on <main> (container "page"),
+   so they react to the space left by the sidebar, not only to the viewport.
+   ========================================================================== */
+
+/* ------------------------------ Tablet and up ------------------------------ */
+
+@media (min-width: 768px) {
+  .container { width: min(var(--content-max), 100% - 3rem); }
+
+  /* Persistent sidebar: icon rail when closed, ~1/3 of the screen when open */
+  .sidebar {
+    width: var(--rail-w);
+    max-width: none;
+    transform: none;
+    visibility: visible;
+    transition: width var(--dur) var(--ease);
+  }
+  body.sb-open .sidebar { width: var(--sidebar-w); }
+  .sidebar-head,
+  .sidebar-nav { padding-inline: 14px; }
+  .nav-link { padding-inline: 11px; }
+
+  /* Collapsed icon rail: everything is centred on the rail's axis, labels are
+     visually hidden (still read by assistive tech), nothing can overflow. */
+  body:not(.sb-open) .sidebar { --nav-pad: 15.5px; }
+  body:not(.sb-open) .sidebar-head {
+    justify-content: center;
+    padding-inline: 0;
+  }
+  body:not(.sb-open) .sidebar .brand { display: none; }
+  body:not(.sb-open) .sidebar-nav {
+    align-items: center;
+    padding-inline: 0;
+  }
+  body:not(.sb-open) .nav-link {
+    width: 48px;
+    padding: 0;
+    gap: 0;
+    justify-content: center;
+  }
+  body:not(.sb-open) .nav-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+  body:not(.sb-open) .sidebar-foot {
+    padding: 14px 0 16px;
+    justify-items: center;
+  }
+  body:not(.sb-open) .sidebar-foot .social-list {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
+  body:not(.sb-open) .sidebar-note { display: none; }
+  .sidebar-backdrop { display: none; }
+  body.sb-open { overflow: visible; }
+
+  .app {
+    margin-left: var(--rail-w);
+    transition: margin-left var(--dur) var(--ease);
+  }
+  body.sb-open .app { margin-left: var(--sidebar-w); }
+  body.sb-init .app,
+  body.sb-init .sidebar { transition: none; }
+
+  .topbar {
+    justify-content: flex-end;
+    padding-inline: 1.5rem;
+  }
+  .topbar-menu,
+  .topbar-brand,
+  .topbar-spacer { display: none; }
+  .topbar .topbar-cta { display: inline-flex; }
+
+  .footer-grid { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1fr); }
+}
+
+@media (min-width: 1024px) {
+  .container { width: min(var(--content-max), 100% - 4rem); }
+  .topbar { padding-inline: 2rem; }
+}
+
+/* ------------------------------ Footer / modal (outside <main>) ------------------------------ */
+
+@media (min-width: 720px) {
+  .modal-details {
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
+    gap: var(--space-6);
+    padding: var(--space-6);
+  }
+}
+
+@media (max-width: 719px) {
+  .modal-panel { max-height: 96vh; }
+  .modal-details > * { transition-delay: 0.3s !important; }
+}
+
+/* ------------------------------ Page content (container queries) ------------------------------ */
+
+@container page (min-width: 480px) {
+  .tech-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .form-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+
+@container page (min-width: 560px) {
+  .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .services-grid > :last-child { grid-column: 1 / -1; }
+}
+
+@container page (min-width: 640px) {
+  /* Horizontal timeline */
+  .timeline {
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(138px, 1fr);
+    gap: 0;
+    padding: 12px 0 var(--space-4);
+    border-left: 0;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+  }
+  .timeline-item {
+    padding: var(--space-5) var(--space-5) 0 0;
+    border-top: 2px solid var(--cobalt);
+    scroll-snap-align: start;
+  }
+  .timeline-item::before {
+    left: 0;
+    top: -9px;
+    box-shadow: 0 0 0 5px var(--midnight);
+  }
+  .section--surface .timeline-item::before { box-shadow: 0 0 0 5px #0d0e13; }
+}
+
+@container page (min-width: 720px) {
+  .about-hero-grid {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: var(--space-7);
+  }
+  .about-photo { order: 0; justify-self: end; }
+}
+
+@container page (min-width: 760px) {
+  .hero-grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: var(--space-6); }
+  .mockup-stage { min-height: 420px; }
+  .split { grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: var(--space-7); }
+  .why-grid { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: var(--space-7); }
+  .why-intro { position: sticky; top: calc(var(--topbar-h) + 24px); }
+  .tech-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .contact-options { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
+  .contact-split { grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: var(--space-7); }
+  .contact-split .contact-info { order: 2; }
+  .contact-split .form-card { order: 1; }
+}
+
+@container page (min-width: 820px) {
+  .card-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+  .services-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .services-grid > * { grid-column: span 2; }
+  .services-grid > :nth-child(n + 4) { grid-column: span 3; }
+  .services-grid > :last-child { grid-column: span 3; }
+
+  .faq-split { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: var(--space-7); }
+  .faq-intro { position: sticky; top: calc(var(--topbar-h) + 24px); }
+
+  /* Packages: cards share one row, details open directly below their card */
+  .packages {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: auto auto;
+    column-gap: var(--space-5);
+    row-gap: 0;
+  }
+  .package { display: contents; }
+  .package > .package-card { grid-row: 1; }
+  .package > .disclosure-panel { grid-row: 2; }
+  .package:nth-child(1) > * { grid-column: 1; }
+  .package:nth-child(2) > * { grid-column: 2; }
+  .package:nth-child(3) > * { grid-column: 3; }
+  .package-card.is-featured { transform: translateY(-8px); height: calc(100% + 8px); }
+  .package-card.is-featured:hover { transform: translateY(-8px); }
+}
+
+@container page (max-width: 819px) {
+  .packages { max-width: 620px; margin-inline: auto; }
+  .package { display: grid; }
+  .package-card.is-featured { transform: none; }
+}
+
+/* Footer links sit outside <main>, so they use the viewport */
+@media (max-width: 767px) {
+  .footer-grid { padding-block: var(--space-6); }
+  .btn-row .btn { flex: 1 1 auto; }
+}
+
+@media (max-width: 420px) {
+  h1 { font-size: 2rem; }
+  .carousel-controls { gap: var(--space-3); }
+  .carousel-count { order: 5; flex-basis: 100%; }
+}
+
+/* ------------------------------ Reduced motion ------------------------------ */
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
+  }
+  html.js-ready .reveal {
+    opacity: 1;
+    transform: none;
+  }
+  .browser,
+  .phone,
+  .mockup-glow { animation: none !important; }
+}

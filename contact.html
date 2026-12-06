@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101116">
+  <title>Kontak — RASWEB</title>
+  <meta name="description" content="Punya ide website? Hubungi RASWEB lewat WhatsApp atau isi formulir singkat untuk berdiskusi sebelum memilih paket atau konsep.">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/i18n.js" defer></script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Lewati ke konten utama</a>
+  <noscript>
+    <nav class="noscript-nav" aria-label="Navigasi">
+      <a href="index.html">Beranda</a> <a href="about.html">Tentang</a> <a href="project.html">Project</a>
+      <a href="pricing.html">Harga</a> <a href="contact.html">Kontak</a>
+    </nav>
+  </noscript>
+
+  <div class="app">
+    <div data-slot="topbar"></div>
+
+    <main id="main">
+      <!-- Contact hero -->
+      <section class="page-hero page-hero--center" aria-labelledby="contact-title">
+        <div class="container">
+          <h1 id="contact-title" data-i18n-html="contact.hero.title">Punya Ide? <span class="accent">Mari Kita Wujudkan.</span></h1>
+          <p class="lead" data-i18n="contact.hero.lead">Belum yakin paket atau konsep apa yang cocok? Ceritakan dulu kebutuhanmu, lalu kita bahas bersama sebelum kamu memutuskan.</p>
+          <a class="btn btn-primary btn-arrow" href="#" data-wa-general target="_blank" rel="noopener noreferrer" data-i18n="contact.hero.cta">Hubungi via WhatsApp</a>
+        </div>
+      </section>
+
+      <!-- Contact options -->
+      <section class="section section--flush-top" aria-labelledby="options-title">
+        <div class="container">
+          <h2 id="options-title" class="visually-hidden" data-i18n="contact.options.title">Pilihan kontak</h2>
+          <div class="contact-options">
+            <div class="wa-card reveal">
+              <span class="eyebrow" data-i18n="contact.wa.eyebrow">Cara tercepat</span>
+              <h3 data-i18n="contact.wa.title">Chat lewat WhatsApp</h3>
+              <p class="lead" data-i18n="contact.wa.text">Kontak utama untuk konsultasi dan pemesanan website.</p>
+              <p class="wa-number">+62 857-5954-7987</p>
+              <a class="btn btn-primary btn-arrow" href="#" data-wa-general target="_blank" rel="noopener noreferrer" data-i18n="contact.hero.cta">Hubungi via WhatsApp</a>
+            </div>
+            <div class="socials-card reveal">
+              <h3 data-i18n="contact.social.title">Media sosial</h3>
+              <p class="social-text" data-i18n="contact.social.text">Ikuti perjalanan saya di platform lain.</p>
+              <div class="social-list" data-social-list="extra"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Split: information + form -->
+      <section class="section section--surface" aria-labelledby="form-title">
+        <div class="container contact-split">
+          <aside class="contact-info reveal" aria-labelledby="info-title">
+            <h2 id="info-title" data-i18n="contact.info.title">Informasi Kontak</h2>
+            <ul class="contact-list">
+              <li><span class="label">WhatsApp</span><a href="#" data-wa-general target="_blank" rel="noopener noreferrer">+62 857-5954-7987</a></li>
+              <li><span class="label">Instagram</span><a href="https://www.instagram.com/rasyudo_web_developer" target="_blank" rel="noopener noreferrer">@rasyudo_web_developer</a></li>
+              <li><span class="label">TikTok</span><a href="https://www.tiktok.com/@rasyudo_web_developer" target="_blank" rel="noopener noreferrer">@rasyudo_web_developer</a></li>
+              <li><span class="label">GitHub</span><a href="https://github.com/rasyudokw-tech" target="_blank" rel="noopener noreferrer">rasyudokw-tech</a></li>
+            </ul>
+            <blockquote class="quote" data-i18n="contact.message">Halo, saya Rasyudo, pembuat RASWEB. Saya senang mengubah ide menjadi website yang rapi dan nyaman dipakai. Belum yakin paket atau konsepnya? Tidak apa-apa. Ceritakan dulu idemu, kita bahas bersama sebelum kamu memutuskan untuk memesan. Balasan mungkin tidak langsung, tapi saya akan membalas secepat yang saya bisa.</blockquote>
+            <p class="note" data-i18n="contact.info.note">Formulir di samping tidak mengirim pesan otomatis. Kamu akan diarahkan ke WhatsApp dan perlu menekan Kirim sendiri.</p>
+          </aside>
+
+          <div class="form-card reveal">
+            <h2 id="form-title" data-i18n="form.title">Ceritakan Kebutuhanmu</h2>
+            <p class="field-hint form-note" data-i18n="form.hint">Kolom bertanda * wajib diisi.</p>
+            <form id="contact-form" novalidate>
+              <div class="form-grid">
+                <div class="form-grid form-row">
+                  <div class="field">
+                    <label for="f-name"><span data-i18n="form.name">Nama</span> <span class="req" aria-hidden="true">*</span></label>
+                    <input class="input" id="f-name" name="name" type="text" autocomplete="name" maxlength="60" required aria-describedby="e-name">
+                    <p class="field-error" id="e-name" role="alert"></p>
+                  </div>
+                  <div class="field">
+                    <label for="f-wa"><span data-i18n="form.whatsapp">WhatsApp</span> <span class="req" aria-hidden="true">*</span></label>
+                    <input class="input" id="f-wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="08123456789" required aria-describedby="e-wa h-wa">
+                    <p class="field-hint" id="h-wa" data-i18n="form.whatsapp.hint">Contoh: 08123456789 atau +628123456789</p>
+                    <p class="field-error" id="e-wa" role="alert"></p>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="f-email"><span data-i18n="form.email">Email</span> <span class="opt" data-i18n="form.optional">(opsional)</span></label>
+                  <input class="input" id="f-email" name="email" type="email" autocomplete="email" maxlength="120" aria-describedby="e-email">
+                  <p class="field-error" id="e-email" role="alert"></p>
+                </div>
+                <div class="form-grid form-row">
+                  <div class="field">
+                    <label for="f-type"><span data-i18n="form.type">Jenis Website</span> <span class="req" aria-hidden="true">*</span></label>
+                    <select class="select" id="f-type" name="type" required aria-describedby="e-type">
+                      <option value="" data-i18n="form.type.choose">Pilih jenis website</option>
+                      <option value="landing" data-i18n="form.type.landing">Landing Page</option>
+                      <option value="company" data-i18n="form.type.company">Company Profile</option>
+                      <option value="portfolio" data-i18n="form.type.portfolio">Website Portofolio</option>
+                      <option value="custom" data-i18n="form.type.custom">Website Custom</option>
+                      <option value="improve" data-i18n="form.type.improve">Perbaikan Website</option>
+                      <option value="unsure" data-i18n="form.type.unsure">Belum yakin</option>
+                    </select>
+                    <p class="field-error" id="e-type" role="alert"></p>
+                  </div>
+                  <div class="field">
+                    <label for="f-package"><span data-i18n="form.package">Pilihan Paket</span> <span class="opt" data-i18n="form.optional">(opsional)</span></label>
+                    <select class="select" id="f-package" name="package">
+                      <option value="" data-i18n="form.package.none">Belum memilih</option>
+                      <option value="starter" data-i18n="form.package.starter">Starter — Rp200.000</option>
+                      <option value="business" data-i18n="form.package.business">Business — Rp350.000</option>
+                      <option value="premium" data-i18n="form.package.premium">Premium — Rp500.000+</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="f-desc"><span data-i18n="form.desc">Deskripsi Proyek</span> <span class="req" aria-hidden="true">*</span></label>
+                  <textarea class="textarea" id="f-desc" name="description" maxlength="1000" required aria-describedby="e-desc h-desc"></textarea>
+                  <p class="field-hint" id="h-desc"><span data-i18n="form.desc.hint">Minimal 10 karakter, maksimal 1000.</span> <span id="desc-count">0/1000</span></p>
+                  <p class="field-error" id="e-desc" role="alert"></p>
+                </div>
+                <fieldset class="field" aria-describedby="e-purpose">
+                  <legend><span data-i18n="form.purpose">Tujuan Menghubungi</span> <span class="req" aria-hidden="true">*</span></legend>
+                  <div class="radio-row">
+                    <label class="radio-pill"><input type="radio" name="purpose" value="consult"><span data-i18n="form.purpose.consult">Konsultasi</span></label>
+                    <label class="radio-pill"><input type="radio" name="purpose" value="order"><span data-i18n="form.purpose.order">Pesan Website</span></label>
+                    <label class="radio-pill"><input type="radio" name="purpose" value="other"><span data-i18n="form.purpose.other">Pertanyaan Lain</span></label>
+                  </div>
+                  <p class="field-error" id="e-purpose" role="alert"></p>
+                </fieldset>
+                <div><button class="btn btn-primary btn-arrow" type="submit" data-i18n="form.submit">Lanjutkan ke WhatsApp</button></div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Closing CTA -->
+      <section class="section" aria-labelledby="contact-cta-title">
+        <div class="container">
+          <div class="cta-band reveal">
+            <h2 id="contact-cta-title" data-i18n="contact.cta.title">Yuk, ngobrol santai dulu.</h2>
+            <p class="lead" data-i18n="contact.cta.text">Tidak perlu ragu. Ceritakan idemu lewat WhatsApp, kita cari titik awal yang pas.</p>
+            <a class="btn btn-primary btn-arrow" href="#" data-wa-general target="_blank" rel="noopener noreferrer" data-i18n="contact.cta.btn">Chat via WhatsApp</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div data-slot="footer"></div>
+  </div>
+
+  <dialog class="confirm" id="confirm-dialog" aria-labelledby="confirm-title">
+    <div class="confirm-inner">
+      <h2 id="confirm-title" data-i18n="confirm.title">Periksa Pesanmu</h2>
+      <p data-i18n="confirm.text">Pesan ini belum terkirim. Tekan tombol di bawah untuk membuka WhatsApp, lalu tekan Kirim sendiri di sana.</p>
+      <pre class="confirm-preview" id="confirm-preview"></pre>
+      <div class="btn-row">
+        <a class="btn btn-primary btn-arrow" id="confirm-open" href="#" target="_blank" rel="noopener noreferrer" data-i18n="confirm.open">Buka WhatsApp</a>
+        <button class="btn btn-secondary" type="button" id="confirm-edit" data-i18n="confirm.edit">Ubah Pesan</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div data-slot="sidebar"></div>
+</body>
+</html>

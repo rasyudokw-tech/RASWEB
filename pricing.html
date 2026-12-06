@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101116">
+  <title>Harga dan FAQ — RASWEB</title>
+  <meta name="description" content="Paket website RASWEB: Starter, Business, dan Premium dengan harga jelas, ketentuan transparan, serta jawaban pertanyaan yang sering diajukan.">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/i18n.js" defer></script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/pricing.js" defer></script>
+  <script src="js/faq.js" defer></script>
+</head>
+<body data-page="pricing">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Lewati ke konten utama</a>
+  <noscript>
+    <nav class="noscript-nav" aria-label="Navigasi">
+      <a href="index.html">Beranda</a> <a href="about.html">Tentang</a> <a href="project.html">Project</a>
+      <a href="pricing.html">Harga</a> <a href="contact.html">Kontak</a>
+    </nav>
+  </noscript>
+
+  <div class="app">
+    <div data-slot="topbar"></div>
+
+    <main id="main">
+      <!-- Pricing hero -->
+      <section class="page-hero page-hero--center" aria-labelledby="pricing-title">
+        <div class="container">
+          <h1 id="pricing-title" data-i18n="pricing.hero.title">Harga Simpel dan Jelas</h1>
+          <p class="lead" data-i18n="pricing.hero.lead">Setiap proyek berbeda. Pilih paket yang paling mendekati kebutuhanmu, lalu kita sesuaikan bersama.</p>
+        </div>
+      </section>
+
+      <!-- Packages -->
+      <section class="section section--flush-top" aria-label="Paket" data-i18n-attr="aria-label:pricing.packages">
+        <div class="container">
+          <div class="packages" data-packages>
+
+            <!-- STARTER -->
+            <article class="package" data-package="starter">
+              <div class="package-card">
+                <div class="package-top"><h2 class="package-name">Starter</h2></div>
+                <p class="package-price"><span data-i18n="price.starter">Rp200.000</span></p>
+                <p class="package-summary" data-i18n="pkg.starter.sum">Landing page satu halaman yang fokus.</p>
+                <ul class="feature-list">
+                  <li data-i18n="feat.landing">Landing Page</li>
+                  <li data-i18n="feat.page1">1 Halaman</li>
+                  <li data-i18n="feat.sec35">3–5 Section</li>
+                  <li data-i18n="feat.responsive">Desain Responsif</li>
+                  <li data-i18n="feat.wa">Tombol WhatsApp</li>
+                  <li data-i18n="feat.anim">Animasi Dasar</li>
+                </ul>
+                <div class="package-actions">
+                  <button class="btn btn-secondary" type="button" data-detail-toggle aria-expanded="false" aria-controls="detail-starter"><span data-i18n="pkg.view">Lihat Detail</span></button>
+                  <a class="btn btn-primary btn-arrow" href="#" data-wa-package="starter" target="_blank" rel="noopener noreferrer" data-i18n="pkg.order">Pesan via WhatsApp</a>
+                </div>
+              </div>
+              <div class="disclosure-panel" id="detail-starter">
+                <div class="disclosure-inner">
+                  <div class="package-detail">
+                    <div>
+                      <h3 data-i18n="detail.features">Fitur Lengkap</h3>
+                      <ul class="feature-list">
+                        <li data-i18n="feat.landing">Landing Page</li>
+                        <li data-i18n="feat.page1">1 Halaman</li>
+                        <li data-i18n="feat.sec35">3–5 Section</li>
+                        <li data-i18n="feat.responsive">Desain Responsif</li>
+                        <li data-i18n="feat.wa">Tombol WhatsApp</li>
+                        <li data-i18n="feat.anim">Animasi Dasar</li>
+                        <li data-i18n="feat.host1">Hosting Gratis — 1 Tahun</li>
+                        <li data-i18n="feat.rev1">1 Revisi</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 data-i18n="detail.hostdom">Hosting &amp; Domain</h3>
+                      <p class="detail-note" data-i18n="detail.starter.host">Hosting gratis selama 1 tahun. Starter tidak termasuk domain custom gratis; website memakai opsi domain atau subdomain gratis/berbiaya rendah yang tersedia.</p>
+                      <p class="detail-note" data-i18n="detail.renewal">Setelah tahun pertama, klien membayar biaya perpanjangan hosting dan domain. RASWEB membantu mengelola proses perpanjangannya, tetapi tidak menanggung biayanya.</p>
+                    </div>
+                    <div>
+                      <h3 data-i18n="detail.revisions">Revisi</h3>
+                      <p class="detail-note" data-i18n="detail.starter.rev">1 putaran revisi.</p>
+                      <p class="detail-note" data-i18n="detail.revround">Satu putaran revisi berarti satu kumpulan masukan yang boleh berisi beberapa perubahan sekaligus.</p>
+                    </div>
+                    <div>
+                      <h3 data-i18n="detail.scope">Cakupan &amp; Dukungan</h3>
+                      <p class="detail-note" data-i18n="detail.starter.scope">Starter hanya mencakup fitur yang tercantum di paket ini dan tidak memiliki kuota Priority Support.</p>
+                    </div>
+                    <div class="terms" data-terms></div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- BUSINESS -->
+            <article class="package" data-package="business">
+              <div class="package-card is-featured">
+                <div class="package-top"><h2 class="package-name">Business</h2><span class="chip chip--lime" data-i18n="pkg.badge">Nilai Terbaik</span></div>
+                <p class="package-price"><span data-i18n="price.business">Rp350.000</span></p>
+                <p class="package-summary" data-i18n="pkg.business.sum">Company profile dengan fitur-fitur penting.</p>
+                <ul class="feature-list">
+                  <li data-i18n="feat.company">Company Profile</li>
+                  <li data-i18n="feat.page1">1 Halaman</li>
+                  <li data-i18n="feat.sec57">5–7 Section</li>
+                  <li data-i18n="feat.responsive">Desain Responsif</li>
+                  <li data-i18n="feat.form">Form Kontak</li>
+                  <li data-i18n="feat.seo">SEO Dasar</li>
+                </ul>
+                <div class="package-actions">
+                  <button class="btn btn-secondary" type="button" data-detail-toggle aria-expanded="false" aria-controls="detail-business"><span data-i18n="pkg.view">Lihat Detail</span></button>
+                  <a class="btn btn-primary btn-arrow" href="#" data-wa-package="business" target="_blank" rel="noopener noreferrer" data-i18n="pkg.order">Pesan via WhatsApp</a>
+                </div>
+              </div>
+              <div class="disclosure-panel" id="detail-business">
+                <div class="disclosure-inner">
+                  <div class="package-detail">
+                    <div>
+                      <h3 data-i18n="detail.features">Fitur Lengkap</h3>
+                      <ul class="feature-list">
+                        <li data-i18n="feat.company">Company Profile</li>
+                        <li data-i18n="feat.page1">1 Halaman</li>
+                        <li data-i18n="feat.sec57">5–7 Section</li>
+                        <li data-i18n="feat.responsive">Desain Responsif</li>
+                        <li data-i18n="feat.form">Form Kontak</li>
+                        <li data-i18n="feat.seo">SEO Dasar</li>
+                        <li data-i18n="feat.hostdom1">Hosting &amp; Domain Gratis — 1 Tahun</li>
+                        <li data-i18n="feat.rev2">2 Revisi</li>
+                        <li data-i18n="feat.support3">Priority Support — maksimal 3 permintaan bantuan</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 data-i18n="detail.hostdom">Hosting &amp; Domain</h3>
+                      <p class="detail-note" data-i18n="detail.bp.host">Hosting dan domain gratis selama 1 tahun. Domain bisa kamu pilih sendiri.</p>
+                      <p class="detail-note" data-i18n="detail.renewal">Setelah tahun pertama, klien membayar biaya perpanjangan hosting dan domain. RASWEB membantu mengelola proses perpanjangannya, tetapi tidak menanggung biayanya.</p>
+                      <p class="detail-note" data-i18n="detail.thirdparty">Biaya awal pihak ketiga di luar ketentuan paket harus disepakati dengan klien lebih dulu.</p>
+                    </div>
+                    <div>
+                      <h3 data-i18n="detail.seo">SEO Dasar</h3>
+                      <p class="detail-note" data-i18n="detail.seo.text">Mencakup judul halaman, meta description, struktur heading, sitemap, dan pengaturan dasar agar website mudah ditemukan dan diindeks. RASWEB tidak menjanjikan peringkat Google atau posisi pencarian tertentu.</p>
+                    </div>
+                    <div>
+                      <h3 data-i18n="detail.revisions">Revisi</h3>
+                      <p class="detail-note" data-i18n="detail.business.rev">2 putaran revisi.</p>
+                      <p class="detail-note" data-i18n="detail.revround">Satu putaran revisi berarti satu kumpulan masukan yang boleh berisi beberapa perubahan sekaligus.</p>
+                    </div>
+                    <div>
+                      <h3 data-i18n="detail.support">Priority Support</h3>
+                      <p class="detail-note" data-i18n="detail.business.support">Maksimal 3 permintaan bantuan.</p>
+                      <p class="detail-note" data-i18n="detail.support.rules">Mencakup antrean komunikasi/pengerjaan yang diprioritaskan dan bantuan setelah website tayang. Pertanyaan umum tidak mengurangi kuota. Satu masalah website yang perlu diperbaiki dihitung satu permintaan sampai selesai, meskipun ada beberapa pesan. Kuota tetap bisa dipakai setelah garansi 30 hari berakhir. Jika kuota habis, bantuan berbayar tambahan bisa didiskusikan.</p>
+                    </div>
+                    <div>
+                      <h3 data-i18n="detail.scope">Cakupan &amp; Dukungan</h3>
+                      <p class="detail-note" data-i18n="detail.business.scope">Fitur tambahan yang sederhana bisa didiskusikan lebih dulu.</p>
+                    </div>
+                    <div class="terms" data-terms></div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- PREMIUM -->
+            <article class="package" data-package="premium">
+              <div class="package-card">
+                <div class="package-top"><h2 class="package-name">Premium</h2></div>
+                <p class="package-price"><span data-i18n="price.premium">Rp500.000+</span></p>
+                <p class="package-summary" data-i18n="pkg.premium.sum">Ruang lebih luas untuk ide dan fitur custom. Harga awal, harga akhir sesuai cakupan.</p>
+                <ul class="feature-list">
+                  <li data-i18n="feat.customsite">Website Custom</li>
+                  <li data-i18n="feat.customdesign">Desain Custom</li>
+                  <li data-i18n="feat.advanced">Fitur Lanjutan</li>
+                  <li data-i18n="feat.page13">1–3 Halaman</li>
+                  <li data-i18n="feat.moresec">Section Lebih Banyak</li>
+                  <li data-i18n="feat.responsive">Desain Responsif</li>
+                </ul>
+                <div class="package-actions">
+                  <button class="btn btn-secondary" type="button" data-detail-toggle aria-expanded="false" aria-controls="detail-premium"><span data-i18n="pkg.view">Lihat Detail</span></button>
+                  <a class="btn btn-primary btn-arrow" href="#" data-wa-package="premium" target="_blank" rel="noopener noreferrer" data-i18n="pkg.order">Pesan via WhatsApp</a>
+                </div>
+              </div>
+              <div class="disclosure-panel" id="detail-premium">
+                <div class="disclosure-inner">
+                  <div class="package-detail">
+                    <div>
+                      <h3 data-i18n="detail.features">Fitur Lengkap</h3>
+                      <ul class="feature-list">
+                        <li data-i18n="feat.customsite">Website Custom</li>
+                        <li data-i18n="feat.customdesign">Desain Custom</li>
+                        <li data-i18n="feat.advanced">Fitur Lanjutan</li>
+                        <li data-i18n="feat.page13">1–3 Halaman</li>
+                        <li data-i18n="feat.moresec">Section Lebih Banyak</li>
+                        <li data-i18n="feat.responsive">Desain Responsif</li>
+                        <li data-i18n="feat.hostdom1">Hosting &amp; Domain Gratis — 1 Tahun</li>
+                        <li data-i18n="feat.rev3">3+ Revisi</li>
+                        <li data-i18n="feat.support5">Priority Support — maksimal 5 permintaan bantuan</li>
+                        <li data-i18n="feat.customfeat">Fitur custom sesuai kebutuhan klien dan kompleksitas proyek</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 data-i18n="detail.price">Harga</h3>
+                      <p class="detail-note" data-i18n="detail.premium.price">Harga Premium adalah harga awal. Harga akhir bergantung pada cakupan dan kompleksitas proyek.</p>
+                    </div>
+                    <div>
+                      <h3 data-i18n="detail.hostdom">Hosting &amp; Domain</h3>
+                      <p class="detail-note" data-i18n="detail.bp.host">Hosting dan domain gratis selama 1 tahun. Domain bisa kamu pilih sendiri.</p>
+                      <p class="detail-note" data-i18n="detail.renewal">Setelah tahun pertama, klien membayar biaya perpanjangan hosting dan domain. RASWEB membantu mengelola proses perpanjangannya, tetapi tidak menanggung biayanya.</p>
+                      <p class="detail-note" data-i18n="detail.thirdparty">Biaya awal pihak ketiga di luar ketentuan paket harus disepakati dengan klien lebih dulu.</p>
+                    </div>
+                    <div>
+                      <h3 data-i18n="detail.revisions">Revisi</h3>
+                      <p class="detail-note" data-i18n="detail.premium.rev">3+ putaran revisi. Jumlah akhir putaran revisi harus disepakati sebelum pengerjaan dimulai.</p>
+                      <p class="detail-note" data-i18n="detail.revround">Satu putaran revisi berarti satu kumpulan masukan yang boleh berisi beberapa perubahan sekaligus.</p>
+                    </div>
+                    <div>
+                      <h3 data-i18n="detail.support">Priority Support</h3>
+                      <p class="detail-note" data-i18n="detail.premium.support">Maksimal 5 permintaan bantuan.</p>
+                      <p class="detail-note" data-i18n="detail.support.rules">Mencakup antrean komunikasi/pengerjaan yang diprioritaskan dan bantuan setelah website tayang. Pertanyaan umum tidak mengurangi kuota. Satu masalah website yang perlu diperbaiki dihitung satu permintaan sampai selesai, meskipun ada beberapa pesan. Kuota tetap bisa dipakai setelah garansi 30 hari berakhir. Jika kuota habis, bantuan berbayar tambahan bisa didiskusikan.</p>
+                    </div>
+                    <div>
+                      <h3 data-i18n="detail.scope">Cakupan &amp; Dukungan</h3>
+                      <p class="detail-note" data-i18n="detail.premium.scope">Fitur custom bergantung pada kebutuhan klien dan kompleksitas proyek. Jika anggaran terbatas, kita bisa membahas alternatif atau menyesuaikan fitur.</p>
+                    </div>
+                    <div class="terms" data-terms></div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section section--surface" id="faq" aria-labelledby="faq-title">
+        <div class="container faq-split">
+          <div class="faq-intro reveal">
+            <span class="eyebrow" data-i18n="faq.eyebrow">Perlu Diketahui</span>
+            <h2 id="faq-title" data-i18n-html="faq.title">Pertanyaan, <span class="accent">terjawab.</span></h2>
+            <p class="lead" data-i18n="faq.lead">Jawaban singkat untuk pertanyaan yang paling sering ditanyakan.</p>
+          </div>
+          <div class="faq-list" data-faq>
+            <article class="faq-item reveal">
+              <h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-a1"><span data-i18n="faq.q1">Berapa biaya pembuatan website?</span><span class="faq-icon" aria-hidden="true"></span></button></h3>
+              <div class="disclosure-panel" id="faq-a1"><div class="disclosure-inner"><div class="faq-answer"><p data-i18n="faq.a1">Biaya mengikuti paket yang dipilih: Starter Rp200.000, Business Rp350.000, dan Premium mulai dari Rp500.000+. Harga Premium adalah harga awal; harga akhir bergantung pada cakupan dan kompleksitas proyek. Hosting gratis selama 1 tahun termasuk di semua paket, dan domain gratis selama 1 tahun untuk Business dan Premium.</p></div></div></div>
+            </article>
+            <article class="faq-item reveal">
+              <h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-a2"><span data-i18n="faq.q2">Berapa lama proses pembuatan website?</span><span class="faq-icon" aria-hidden="true"></span></button></h3>
+              <div class="disclosure-panel" id="faq-a2"><div class="disclosure-inner"><div class="faq-answer"><p data-i18n="faq.a2">Waktu pengerjaan bergantung pada kompleksitas proyek dan kelengkapan materi yang diberikan. Estimasi pengerjaan akan dibicarakan sebelum proyek dimulai.</p></div></div></div>
+            </article>
+            <article class="faq-item reveal">
+              <h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-a3"><span data-i18n="faq.q3">Apakah website bisa dibuka di HP dan tablet?</span><span class="faq-icon" aria-hidden="true"></span></button></h3>
+              <div class="disclosure-panel" id="faq-a3"><div class="disclosure-inner"><div class="faq-answer"><p data-i18n="faq.a3">Ya. Website dirancang responsif agar tampilannya menyesuaikan berbagai ukuran layar, termasuk desktop, tablet, dan smartphone.</p></div></div></div>
+            </article>
+            <article class="faq-item reveal">
+              <h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-a4"><span data-i18n="faq.q4">Apakah saya bisa meminta revisi?</span><span class="faq-icon" aria-hidden="true"></span></button></h3>
+              <div class="disclosure-panel" id="faq-a4"><div class="disclosure-inner"><div class="faq-answer"><p data-i18n="faq.a4">Ya. Starter mencakup 1 putaran revisi, Business 2 putaran, dan Premium 3+ putaran (jumlah akhirnya disepakati sebelum pengerjaan dimulai). Satu putaran revisi berarti satu kumpulan masukan yang boleh berisi beberapa perubahan sekaligus.</p></div></div></div>
+            </article>
+            <article class="faq-item reveal">
+              <h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-a5"><span data-i18n="faq.q5">Apa saja yang perlu saya siapkan untuk memulai?</span><span class="faq-icon" aria-hidden="true"></span></button></h3>
+              <div class="disclosure-panel" id="faq-a5"><div class="disclosure-inner"><div class="faq-answer"><p data-i18n="faq.a5">Cukup ceritakan tujuan website-mu. Jika sudah ada, siapkan juga logo, foto, dan teks yang ingin ditampilkan. Kalau belum lengkap, kita bisa diskusikan bersama.</p></div></div></div>
+            </article>
+            <article class="faq-item reveal">
+              <h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-a6"><span data-i18n="faq.q6">Bagaimana alur kerja sama dengan RASWEB?</span><span class="faq-icon" aria-hidden="true"></span></button></h3>
+              <div class="disclosure-panel" id="faq-a6"><div class="disclosure-inner"><div class="faq-answer"><p data-i18n="faq.a6">Pertama kita berdiskusi tentang kebutuhanmu dan memilih paket. DP dibayar sebelum pengerjaan dimulai, lalu website dikerjakan dan kamu bisa memberi masukan selama prosesnya. Setelah website selesai, kamu mengeceknya, kekurangan dalam cakupan yang disepakati diperbaiki, sisa pembayaran dilunasi, lalu website dipublikasikan dan diserahterimakan. Setelah tayang, ada garansi 30 hari.</p></div></div></div>
+            </article>
+            <article class="faq-item reveal">
+              <h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-a7"><span data-i18n="faq.q7">Bagaimana cara memesan layanan RASWEB?</span><span class="faq-icon" aria-hidden="true"></span></button></h3>
+              <div class="disclosure-panel" id="faq-a7"><div class="disclosure-inner"><div class="faq-answer"><p data-i18n="faq.a7">Pilih paket di halaman ini lalu tekan tombol pesan, atau isi formulir di halaman Kontak. Keduanya membuka WhatsApp dengan pesan yang sudah terisi, dan kamu perlu menekan Kirim sendiri.</p></div></div></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Closing CTA -->
+      <section class="section" aria-labelledby="pricing-cta-title">
+        <div class="container">
+          <div class="cta-band reveal">
+            <h2 id="pricing-cta-title" data-i18n="pricing.cta.title">Masih ragu memilih paket?</h2>
+            <p class="lead" data-i18n="pricing.cta.text">Tidak apa-apa. Ceritakan idemu dan kita cari titik awal yang paling pas.</p>
+            <div class="btn-row">
+              <a class="btn btn-primary btn-arrow" href="contact.html" data-i18n="cta.contact">Hubungi Saya</a>
+              <a class="btn btn-secondary" href="#" data-wa-general target="_blank" rel="noopener noreferrer" data-i18n="cta.whatsapp">WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div data-slot="footer"></div>
+  </div>
+
+  <!-- General terms, cloned into each package detail by pricing.js -->
+  <template id="terms-template">
+    <h3 data-i18n="terms.title">Ketentuan Umum</h3>
+    <div class="term">
+      <div class="term-head"><button class="term-btn" type="button" aria-expanded="false"><span data-i18n="terms.pay.t">Pembayaran</span></button></div>
+      <div class="disclosure-panel"><div class="disclosure-inner"><div class="term-body" data-i18n-html="terms.pay.b"><p>DP bersifat fleksibel dan dinegosiasikan dengan klien. DP harus diterima sebelum pengerjaan dimulai.</p><p>Sisa pembayaran dibayar setelah pekerjaan selesai dan sebelum serah terima/publikasi akhir. Pembayaran untuk cakupan tambahan dibicarakan lebih dulu.</p></div></div></div>
+    </div>
+    <div class="term">
+      <div class="term-head"><button class="term-btn" type="button" aria-expanded="false"><span data-i18n="terms.scope.t">Perubahan Cakupan</span></button></div>
+      <div class="disclosure-panel"><div class="disclosure-inner"><div class="term-body" data-i18n-html="terms.scope.b"><p>Permintaan di luar cakupan awal dibicarakan lebih dulu. Biaya tambahan dapat disepakati jika klien menyetujui.</p><p>Jika anggaran terbatas, kita bahas alternatif atau penyesuaian fitur. Tidak ada pekerjaan tambahan sebelum kedua pihak sepakat.</p></div></div></div>
+    </div>
+    <div class="term">
+      <div class="term-head"><button class="term-btn" type="button" aria-expanded="false"><span data-i18n="terms.cancel.t">Pembatalan</span></button></div>
+      <div class="disclosure-panel"><div class="disclosure-inner"><div class="term-body" data-i18n-html="terms.cancel.b"><ul><li>Sebelum pengerjaan dimulai: pembatalan mengikuti kesepakatan pengembalian DP yang telah disetujui.</li><li>Pada atau di bawah 50% progres: klien dapat membatalkan, dan pembayaran dihitung berdasarkan pekerjaan yang sudah selesai.</li><li>Di atas 50% progres: klien tidak dapat membatalkan secara sepihak.</li><li>Biaya pihak ketiga yang sudah dikeluarkan ikut diperhitungkan.</li><li>Progres dinilai berdasarkan tahapan atau milestone yang disepakati di awal.</li></ul></div></div></div>
+    </div>
+    <div class="term">
+      <div class="term-head"><button class="term-btn" type="button" aria-expanded="false"><span data-i18n="terms.handover.t">Serah Terima</span></button></div>
+      <div class="disclosure-panel"><div class="disclosure-inner"><div class="term-body" data-i18n-html="terms.handover.b"><ul><li>RASWEB memberi tahu klien bahwa website sudah selesai.</li><li>Klien memeriksa website.</li><li>Kekurangan dalam cakupan yang disepakati diperbaiki.</li><li>Klien membayar sisa pembayaran.</li><li>Website dipublikasikan setelah pembayaran lunas.</li><li>Website dan akses milik klien diserahkan.</li></ul></div></div></div>
+    </div>
+    <div class="term">
+      <div class="term-head"><button class="term-btn" type="button" aria-expanded="false"><span data-i18n="terms.late.t">Keterlambatan Pembayaran</span></button></div>
+      <div class="disclosure-panel"><div class="disclosure-inner"><div class="term-body" data-i18n-html="terms.late.b"><ul><li>RASWEB mengingatkan klien jika pembayaran melewati tenggat.</li><li>Publikasi dan serah terima ditunda sampai pembayaran lunas.</li><li>Tidak ada denda keterlambatan otomatis.</li><li>Kesulitan pembayaran bisa dibicarakan.</li></ul></div></div></div>
+    </div>
+    <div class="term">
+      <div class="term-head"><button class="term-btn" type="button" aria-expanded="false"><span data-i18n="terms.warranty.t">Garansi 30 Hari</span></button></div>
+      <div class="disclosure-panel"><div class="disclosure-inner"><div class="term-body" data-i18n-html="terms.warranty.b"><ul><li>Garansi berlaku 30 hari (1 bulan) setelah website dipublikasikan.</li><li>Bug atau error akibat pekerjaan RASWEB diperbaiki gratis selama masa garansi.</li><li>Fitur baru atau perubahan desain dapat dikenakan biaya.</li><li>Masalah layanan pihak ketiga ditangani sesuai penyebabnya.</li><li>Kerusakan akibat perubahan oleh klien atau pihak ketiga tidak otomatis ditanggung.</li><li>Kasus yang signifikan dibicarakan untuk menentukan apakah termasuk garansi atau pekerjaan tambahan.</li></ul></div></div></div>
+    </div>
+    <div class="term">
+      <div class="term-head"><button class="term-btn" type="button" aria-expanded="false"><span data-i18n="terms.maint.t">Pemeliharaan (Opsional)</span></button></div>
+      <div class="disclosure-panel"><div class="disclosure-inner"><div class="term-body" data-i18n-html="terms.maint.b"><p>Pemeliharaan adalah layanan berbayar opsional, hanya jika diminta klien. Tidak wajib dan tidak ditagih otomatis.</p><p>Cakupan dan harganya harus disepakati lebih dulu. Tidak ada pemeliharaan rutin tanpa persetujuan klien.</p></div></div></div>
+    </div>
+  </template>
+
+  <div data-slot="sidebar"></div>
+</body>
+</html>

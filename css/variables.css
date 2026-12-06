@@ -1,0 +1,96 @@
+/* ==========================================================================
+   RASWEB design tokens
+   Palette: Midnight Black / Cobalt Blue / Acid Lime / Soft White
+   ========================================================================== */
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("../assets/fonts/space-grotesk-latin-500-normal.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("../assets/fonts/space-grotesk-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("../assets/fonts/inter-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("../assets/fonts/inter-latin-500-normal.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("../assets/fonts/inter-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Brand colours (approved) */
+  --midnight: #101116;
+  --cobalt: #2457e6;
+  --lime: #c6f135;
+  --soft-white: #f5f6fa;
+
+  /* Derived tints/shades (same hues, used for depth and small-text contrast) */
+  --cobalt-light: #8da6f5;   /* readable cobalt tint for small text on midnight */
+  --cobalt-deep: #1b44b8;    /* hover/pressed state of cobalt */
+  --surface: #171923;        /* cards on midnight */
+  --surface-2: #1f2230;      /* raised cards */
+  --line: rgba(245, 246, 250, 0.1);
+  --line-strong: rgba(245, 246, 250, 0.2);
+  --text: var(--soft-white);
+  --text-muted: rgba(245, 246, 250, 0.74);
+  --text-faint: rgba(245, 246, 250, 0.56);
+  --danger: #ff8a8a;
+
+  /* Typography */
+  --font-heading: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Shape */
+  --radius-card: 18px;
+  --radius-sm: 12px;
+  --radius-pill: 999px;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --space-9: 6.5rem;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 0.8, 0.28, 1);
+  --dur-fast: 160ms;
+  --dur: 280ms;
+  --dur-slow: 520ms;
+
+  /* Layout */
+  --rail-w: 80px;
+  --sidebar-w: clamp(300px, 33.333vw, 460px);
+  --topbar-h: 64px;
+  --content-max: 1120px;
+
+  /* Elevation */
+  --shadow-card: 0 18px 40px -22px rgba(0, 0, 0, 0.7);
+  --glow-cobalt: 0 0 60px -10px rgba(36, 87, 230, 0.55);
+}

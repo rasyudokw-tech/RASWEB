@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101116">
+  <title>Tentang — RASWEB</title>
+  <meta name="description" content="Kenali RASWEB dan pembuatnya: perjalanan belajar, teknologi, dan keterampilan di balik website modern dan responsif.">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/i18n.js" defer></script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="about">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Lewati ke konten utama</a>
+  <noscript>
+    <nav class="noscript-nav" aria-label="Navigasi">
+      <a href="index.html">Beranda</a> <a href="about.html">Tentang</a> <a href="project.html">Project</a>
+      <a href="pricing.html">Harga</a> <a href="contact.html">Kontak</a>
+    </nav>
+  </noscript>
+
+  <div class="app">
+    <div data-slot="topbar"></div>
+
+    <main id="main">
+      <!-- 1. About hero: text left, photo right -->
+      <section class="page-hero" aria-labelledby="about-title">
+        <div class="container about-hero-grid">
+          <div class="about-copy">
+            <span class="eyebrow" data-i18n="about.hero.eyebrow">Tentang Saya</span>
+            <h1 id="about-title" data-i18n-html="about.hero.title">Mengenal RASWEB <span class="accent">dan pembuatnya.</span></h1>
+            <p class="lead" data-i18n="about.hero.p1">Saya Rasyudo, pembuat RASWEB. Saya tertarik pada pengembangan web dan senang membangun website yang bermanfaat.</p>
+            <p class="lead" data-i18n="about.hero.p2">Saya ingin terus bertumbuh sebagai developer dengan mengubah ide menjadi proyek dan belajar dari setiap prosesnya.</p>
+            <div class="btn-row">
+              <a class="btn btn-primary btn-arrow" href="contact.html" data-i18n="cta.getStarted">Mulai Sekarang</a>
+              <a class="btn btn-secondary" href="project.html" data-i18n="cta.viewProjects">Lihat Project</a>
+            </div>
+          </div>
+          <figure class="about-photo">
+            <picture>
+              <source type="image/webp" srcset="assets/images/aing-583.webp">
+              <img src="assets/images/aing-583.jpg" width="583" height="581" alt="Foto Rasyudo, pembuat RASWEB" data-i18n-attr="alt:about.hero.imgAlt">
+            </picture>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 2. About RASWEB -->
+      <section class="section" aria-labelledby="about-rasweb-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">RASWEB</span>
+            <h2 id="about-rasweb-title" data-i18n-html="about.rasweb.title">Sederhana, jelas, <span class="accent">dan praktis.</span></h2>
+          </div>
+          <div class="card-grid card-grid--3">
+            <article class="card card--static reveal">
+              <h3 data-i18n="about.rasweb.c1t">Siapa RASWEB</h3>
+              <p data-i18n="about.rasweb.c1d">RASWEB adalah brand pengembangan web personal yang berfokus pada website modern, responsif, bersih, dan praktis.</p>
+            </article>
+            <article class="card card--static reveal">
+              <h3 data-i18n="about.rasweb.c2t">Yang Saya Bangun</h3>
+              <p data-i18n="about.rasweb.c2d">Website yang dirancang sesuai kebutuhanmu dan nyaman dibuka di HP, tablet, maupun komputer.</p>
+            </article>
+            <article class="card card--static reveal">
+              <h3 data-i18n="about.rasweb.c3t">Cara Bekerja</h3>
+              <p data-i18n="about.rasweb.c3d">Prosesnya ramah dan mudah didiskusikan. Masukanmu bisa disampaikan langsung saat website mulai terbentuk.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. My Journey -->
+      <section class="section section--surface" id="journey" aria-labelledby="journey-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow" data-i18n="about.journey.eyebrow">Perjalanan Saya</span>
+            <h2 id="journey-title" data-i18n-html="about.journey.title">Belajar <span class="accent">sambil praktik.</span></h2>
+            <p class="lead" data-i18n="about.journey.lead">Perjalanan saya dalam belajar dan mengembangkan skill di dunia programming.</p>
+          </div>
+          <ol class="timeline reveal">
+            <li class="timeline-item">
+              <span class="timeline-date" data-i18n="date.jun">Juni 2026</span>
+              <h3>HTML</h3>
+              <p data-i18n="journey.t1">Mulai belajar struktur dasar website dan memahami cara kerja tag serta element.</p>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-date" data-i18n="date.jul">Juli 2026</span>
+              <h3>CSS</h3>
+              <p data-i18n="journey.t2">Belajar styling, layout, warna, dan responsive design.</p>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-date" data-i18n="date.aug">Agustus 2026</span>
+              <h3>JavaScript</h3>
+              <p data-i18n="journey.t3">Membuat website lebih interaktif dengan DOM, event, dan animasi sederhana.</p>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-date" data-i18n="date.sep">September 2026</span>
+              <h3>Python</h3>
+              <p data-i18n="journey.t4">Sedang mempelajari logika pemrograman dan dasar backend.</p>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-date" data-i18n="date.oct">Oktober 2026</span>
+              <h3>Database &amp; SQL</h3>
+              <p data-i18n="journey.t5">Mulai mempelajari database dan SQL.</p>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-date" data-i18n="date.nov">November 2026</span>
+              <h3 data-i18n="journey.title6">Dasar-Dasar Keamanan Siber</h3>
+              <p data-i18n="journey.t6">Mempelajari dasar-dasar keamanan siber dan mengembangkan keterampilan keamanan yang etis.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 4. Technologies & Skills (add a tile = copy one <article class="tile">) -->
+      <section class="section" aria-labelledby="tech-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow" data-i18n="about.tech.eyebrow">Teknologi &amp; Skill</span>
+            <h2 id="tech-title" data-i18n-html="about.tech.title">Yang sedang saya <span class="accent">pelajari.</span></h2>
+            <p class="lead" data-i18n="about.tech.lead">Klik salah satu kartu untuk melihat kapan saya mulai belajar.</p>
+          </div>
+          <div class="tech-grid" data-tech-grid>
+            <article class="tile reveal" data-tile>
+              <h3><button class="tile-head" type="button" aria-expanded="false" aria-controls="tech-html"><span class="tile-logo"><img src="assets/icons/html5.svg" width="30" height="30" alt=""></span><span>HTML</span><span class="tile-icon" aria-hidden="true"></span></button></h3>
+              <div class="disclosure-panel" id="tech-html"><div class="disclosure-inner"><div class="tile-body">
+                <p class="tile-date"><span data-i18n="tech.started">Mulai belajar</span>: <span data-i18n="date.jun">Juni 2026</span></p>
+                <p data-i18n="journey.t1">Mulai belajar struktur dasar website dan memahami cara kerja tag serta element.</p>
+              </div></div></div>
+            </article>
+            <article class="tile reveal" data-tile>
+              <h3><button class="tile-head" type="button" aria-expanded="false" aria-controls="tech-css"><span class="tile-logo"><img src="assets/icons/css.svg" width="30" height="30" alt=""></span><span>CSS</span><span class="tile-icon" aria-hidden="true"></span></button></h3>
+              <div class="disclosure-panel" id="tech-css"><div class="disclosure-inner"><div class="tile-body">
+                <p class="tile-date"><span data-i18n="tech.started">Mulai belajar</span>: <span data-i18n="date.jul">Juli 2026</span></p>
+                <p data-i18n="journey.t2">Belajar styling, layout, warna, dan responsive design.</p>
+              </div></div></div>
+            </article>
+            <article class="tile reveal" data-tile>
+              <h3><button class="tile-head" type="button" aria-expanded="false" aria-controls="tech-js"><span class="tile-logo"><img src="assets/icons/javascript.svg" width="30" height="30" alt=""></span><span>JavaScript</span><span class="tile-icon" aria-hidden="true"></span></button></h3>
+              <div class="disclosure-panel" id="tech-js"><div class="disclosure-inner"><div class="tile-body">
+                <p class="tile-date"><span data-i18n="tech.started">Mulai belajar</span>: <span data-i18n="date.aug">Agustus 2026</span></p>
+                <p data-i18n="journey.t3">Membuat website lebih interaktif dengan DOM, event, dan animasi sederhana.</p>
+              </div></div></div>
+            </article>
+            <article class="tile reveal" data-tile>
+              <h3><button class="tile-head" type="button" aria-expanded="false" aria-controls="tech-python"><span class="tile-logo"><img src="assets/icons/python.svg" width="30" height="30" alt=""></span><span>Python</span><span class="tile-icon" aria-hidden="true"></span></button></h3>
+              <div class="disclosure-panel" id="tech-python"><div class="disclosure-inner"><div class="tile-body">
+                <p class="tile-date"><span data-i18n="tech.started">Mulai belajar</span>: <span data-i18n="date.sep">September 2026</span></p>
+                <p data-i18n="journey.t4">Sedang mempelajari logika pemrograman dan dasar backend.</p>
+              </div></div></div>
+            </article>
+            <article class="tile reveal" data-tile>
+              <h3><button class="tile-head" type="button" aria-expanded="false" aria-controls="tech-sql"><span class="tile-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></span><span>SQL</span><span class="tile-icon" aria-hidden="true"></span></button></h3>
+              <div class="disclosure-panel" id="tech-sql"><div class="disclosure-inner"><div class="tile-body">
+                <p class="tile-date"><span data-i18n="tech.started">Mulai belajar</span>: <span data-i18n="date.oct">Oktober 2026</span></p>
+                <p data-i18n="journey.t5">Mulai mempelajari database dan SQL.</p>
+              </div></div></div>
+            </article>
+            <article class="tile reveal" data-tile>
+              <h3><button class="tile-head" type="button" aria-expanded="false" aria-controls="tech-cyber"><span class="tile-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.6-3.2 8.2-8 9-4.8-.8-8-4.4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><span data-i18n="tech.cyber">Cybersecurity</span><span class="tile-icon" aria-hidden="true"></span></button></h3>
+              <div class="disclosure-panel" id="tech-cyber"><div class="disclosure-inner"><div class="tile-body">
+                <p class="tile-date"><span data-i18n="tech.started">Mulai belajar</span>: <span data-i18n="date.nov">November 2026</span></p>
+                <p data-i18n="journey.t6">Mempelajari dasar-dasar keamanan siber dan mengembangkan keterampilan keamanan yang etis.</p>
+              </div></div></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Closing CTA -->
+      <section class="section" aria-labelledby="about-cta-title">
+        <div class="container">
+          <div class="cta-band reveal">
+            <h2 id="about-cta-title" data-i18n="about.cta.title">Punya ide di pikiranmu?</h2>
+            <p class="lead" data-i18n="about.cta.text">Ceritakan apa yang ada di pikiranmu. Saya akan membantu mewujudkannya menjadi website.</p>
+            <div class="btn-row">
+              <a class="btn btn-primary btn-arrow" href="contact.html" data-i18n="cta.getStarted">Mulai Sekarang</a>
+              <a class="btn btn-secondary" href="project.html" data-i18n="cta.viewProjects">Lihat Project</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div data-slot="footer"></div>
+  </div>
+
+  <div data-slot="sidebar"></div>
+</body>
+</html>
